@@ -542,10 +542,6 @@ to {
   background: #f2e9ff;
 }
 
-.projects {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 350px)); /* FIX */
-  }
 
        /* ===== Education Hero Section ===== */
 .education-hero {
